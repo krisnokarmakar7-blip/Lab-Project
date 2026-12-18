@@ -1,0 +1,5 @@
+BK-101|Introduction to Algorithms|Thomas H. Cormen|Computer Science|Rack-A1 / Table-1|5|4
+BK-102|Clean Code|Robert C. Martin|Programming|Rack-A2 / Table-1|4|4
+BK-103|Effective Java|Joshua Bloch|Programming|Rack-A2 / Table-2|3|2
+BK-104|Operating System Concepts|Abraham Silberschatz|Computer Science|Rack-B1 / Table-3|6|6
+BK-105|Himu Somogro|Humayun Ahmed|Literature|Rack-C4 / Table-5|10|10
